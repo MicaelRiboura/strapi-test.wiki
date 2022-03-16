@@ -9,6 +9,15 @@ interface BaseModelDTO<GenericObject=GenericObjectDTO> {
   attribute: GenericObject;
 }
 
+const model: BaseModelDTO = {
+  id: 1,
+  attribute: {
+    x: 1
+    y: a
+    z: true
+  }
+}
+
 interface UserDTO extends GenericObjectDTO {
   name: string;
   createdAt: Date;
